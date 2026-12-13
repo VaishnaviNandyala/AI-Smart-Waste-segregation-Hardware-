@@ -27,10 +27,10 @@ All members contributed to testing and system integration.
 ## System components
 
 ### 1. AI/ML model: **Member 1 (Joshitha Bangaru)**
-- **Data preparation** (`Preprocess_augment_.ipynb`): removed corrupt, tiny and near-duplicate images, fixed rotation, converted to RGB, resized to 224x224 and split 70/15/15 per class and photo style.
-- **Augmentation and class weights:** flip, rotation, brightness, contrast, blur and noise on training data only, plus class weights to handle imbalanced classes.
-- **Model:** MobileNetV2 transfer learning, exported to TensorFlow Lite (`waste_model.tflite`) for the Raspberry Pi. Output order: `metal, organic, paper, plastic` (`labels.txt`).
-- **Retraining:** verified images from the manual-check bin are used to fine-tune the model (`verified_dataset.zip`).
+- Data Preparation: (`Preprocess_augment_.ipynb`): removed corrupt, tiny and near-duplicate images, fixed rotation, converted to RGB, resized to 224x224 and split 70/15/15 per class and photo style.
+- And class weights:* flip, rotation, brightness, contrast, blur and noise on training data only, plus class weights to handle imbalanced classes.
+- Model: MobileNetV2 transfer learning, exported to TensorFlow Lite (`waste_model.tflite`) for the Raspberry Pi. Output order: `metal, organic, paper, plastic` (`labels.txt`).
+-  verified images from the manual-check bin are used to fine-tune the model (`verified_dataset.zip`).
 
 ### 2. Camera input and prediction: Member 2 (Veda Aishwarya)
 - Collected images and integrated the camera for real-time capture.
