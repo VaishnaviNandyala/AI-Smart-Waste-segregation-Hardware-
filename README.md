@@ -27,7 +27,6 @@ All members contributed to testing and system integration.
 ## System components
 
 ### 1. AI/ML model: **Member 1 (Joshitha Bangaru)**
-The classifier makes every sorting decision, so it is the core of the system.
 - **Data preparation** (`Preprocess_augment_.ipynb`): removed corrupt, tiny and near-duplicate images, fixed rotation, converted to RGB, resized to 224x224 and split 70/15/15 per class and photo style.
 - **Augmentation and class weights:** flip, rotation, brightness, contrast, blur and noise on training data only, plus class weights to handle imbalanced classes.
 - **Model:** MobileNetV2 transfer learning, exported to TensorFlow Lite (`waste_model.tflite`) for the Raspberry Pi. Output order: `metal, organic, paper, plastic` (`labels.txt`).
